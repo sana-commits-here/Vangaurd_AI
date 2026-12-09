@@ -1,4 +1,3 @@
-```markdown
 # 🛡️ Vanguard AI: Wildlife Poaching Prevention & Intrusion Detection System
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
@@ -25,7 +24,7 @@ An edge-native, real-time computer vision system built to safeguard endangered w
 ## 🏗️ System Architecture
 
 ```text
-wildlife-intrusion-system/
+Vanguard_AI/
 ├── data/
 │   ├── raw/                 # Downloaded dataset (train, valid, test splits & data.yaml)
 │   └── processed/           # Filtered / transformed data
@@ -40,7 +39,7 @@ wildlife-intrusion-system/
 │   └── train.py             # GPU training pipeline with FP16 AMP & dynamic weight export
 ├── app.py                   # Multi-page Streamlit dashboard (Home, Predictor, Analytics, About)
 ├── requirements.txt         # Project dependencies
-└── README.md
+└── Readme.md
 
 ```
 
@@ -60,8 +59,8 @@ wildlife-intrusion-system/
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/your-username/wildlife-intrusion-system.git](https://github.com/your-username/wildlife-intrusion-system.git)
-cd wildlife-intrusion-system
+git clone https://github.com/sana-commits-here/Vanguard_AI.git
+cd Vanguard_AI
 
 ```
 
@@ -73,7 +72,7 @@ python -m venv venv
 .\venv\Scripts\Activate.ps1
 
 # Install CUDA-enabled PyTorch (CUDA 12.4 build)
-pip install torch torchvision torchaudio --index-url [https://download.pytorch.org/whl/cu124](https://download.pytorch.org/whl/cu124)
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
 
 # Install remaining dependencies
 pip install -r requirements.txt
@@ -136,7 +135,7 @@ python src/train.py data/raw/data.yaml
 4. Set it in `src/config.py` or provide it dynamically in the Streamlit UI under the **Predictor** tab:
 
 ```python
-DISCORD_WEBHOOK_URL = "[https://discord.com/api/webhooks/YOUR_WEBHOOK_URL](https://discord.com/api/webhooks/YOUR_WEBHOOK_URL)"
+DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/YOUR_WEBHOOK_URL"
 
 ```
 
@@ -188,7 +187,3 @@ python -c "from ultralytics import YOLO; model = YOLO('models/best.pt'); model.v
 ## 📜 License
 
 Distributed under the **MIT License**. See `LICENSE` for more information.
-
-```
-
-```
